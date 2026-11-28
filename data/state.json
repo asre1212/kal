@@ -2,7 +2,7 @@
   "schema": 1,
   "started_at": "2026-11-06T15:29:05.429626Z",
   "trial_end": "2026-12-06T15:29:05.429626Z",
-  "updated_at": "2026-11-28T08:48:52.111036Z",
+  "updated_at": "2026-11-28T17:28:14.030116Z",
   "buckets": {
     "day_maker": {
       "horizon": "day",
@@ -15208,7 +15208,7 @@
             "action": "buy",
             "side": "yes",
             "limit": 0.38,
-            "after": "2026-11-28T08:48:51.339401Z",
+            "after": "2026-11-28T17:28:13.332218Z",
             "participation": 0.05,
             "credit": 0.0
           },
@@ -15216,14 +15216,14 @@
             "action": "sell",
             "side": "yes",
             "limit": 0.93,
-            "after": "2026-11-28T08:48:51.339401Z",
+            "after": "2026-11-28T17:28:13.332218Z",
             "activated_at": "2026-11-26T12:44:53.625454Z",
             "participation": 0.05,
             "filled": 0,
             "eligible_volume": 0,
             "model": "touch-volume-v2"
           },
-          "mark": 1.0316,
+          "mark": 1.061,
           "unpriced": false
         },
         {
@@ -15243,17 +15243,17 @@
             "action": "buy",
             "side": "no",
             "limit": 0.48,
-            "after": "2026-11-28T08:48:51.339401Z",
+            "after": "2026-11-28T17:28:13.332218Z",
             "participation": 0.05,
             "credit": 0.0
           },
-          "mark": 1.4175,
+          "mark": 1.4475,
           "unpriced": false,
           "sell_order": {
             "action": "sell",
             "side": "no",
             "limit": 0.93,
-            "after": "2026-11-28T08:48:51.339401Z",
+            "after": "2026-11-28T17:28:13.332218Z",
             "activated_at": "2026-11-26T12:44:53.625454Z",
             "participation": 0.05,
             "filled": 0,
@@ -15324,12 +15324,12 @@
           "execution_model": "touch-volume-v2"
         }
       ],
-      "pnl": -0.1309,
-      "mark": 2.4491,
+      "pnl": -0.0715,
+      "mark": 2.5085,
       "entry_deadline": "2026-11-26T19:06:35.602061Z",
       "target_ratio": 0.08139534883720928,
       "reason": "Equal-count tails; prices and spreads passed fixed baseline filters. Research trade, no forecast edge asserted.",
-      "replay_after": "2026-11-28T08:48:51.339401Z",
+      "replay_after": "2026-11-28T17:28:13.332218Z",
       "execution_model": "touch-volume-v2",
       "unpriced": false,
       "depth_shortfall": false,
@@ -16327,9 +16327,25 @@
         "long_maker": 11249.6585,
         "long_taker": 11248.7256
       }
+    },
+    {
+      "at": "2026-11-28T17:28:14.030116Z",
+      "equity": 99934.9497,
+      "cash": 99932.4412,
+      "fees": 135.9188,
+      "drawdown": 0.0008368938799572476,
+      "valuation_incomplete": false,
+      "buckets": {
+        "day_maker": 22520.6977,
+        "day_taker": 22577.8887,
+        "month_maker": 11193.9501,
+        "month_taker": 11143.9697,
+        "long_maker": 11249.7179,
+        "long_taker": 11248.7256
+      }
     }
   ],
-  "runs": 61,
+  "runs": 62,
   "reviews": [
     {
       "at": "2026-11-06T16:00:48.499468Z",
@@ -17096,21 +17112,19 @@
   ],
   "health": {
     "backfill": {
-      "at": "2026-11-28T08:48:51.339401Z",
-      "interval_hours": 8.380131380690468,
+      "at": "2026-11-28T17:28:13.332218Z",
+      "interval_hours": 8.655894772873985,
       "attempted_trades": 1,
       "complete_trades": 1,
       "failed_trades": 0,
       "backfilled_fills": 0,
-      "late_exit_trades": [
-        "T00088"
-      ],
-      "max_exit_lag_hours": 0.6301244276099734
+      "late_exit_trades": [],
+      "max_exit_lag_hours": 0
     },
     "errors": [],
     "data_gap": false,
-    "market_count": 1075,
-    "book_count": 4,
+    "market_count": 1081,
+    "book_count": 6,
     "requested_interval_minutes": 480,
     "status": "ok",
     "note": "8-hour snapshot collection with chronological resting-limit replay. Market stops/time exits require observed books; GitHub schedules may be delayed."
@@ -17120,19 +17134,19 @@
       "horizon": "day",
       "strategy": "Threshold strangle",
       "event": "KXBTCD-26NOV2817",
-      "cost_per_pair": 0.27,
+      "cost_per_pair": 0.38,
       "legs": [
         {
-          "ticker": "KXBTCD-26NOV2817-T58999.99",
+          "ticker": "KXBTCD-26NOV2817-T59249.99",
           "side": "no",
           "title": "Bitcoin price on Nov 28, 2026?",
-          "ask": 0.23
+          "ask": 0.3
         },
         {
-          "ticker": "KXBTCD-26NOV2817-T60999.99",
+          "ticker": "KXBTCD-26NOV2817-T59999.99",
           "side": "yes",
           "title": "Bitcoin price on Nov 28, 2026?",
-          "ask": 0.04
+          "ask": 0.08
         }
       ]
     },
@@ -17140,29 +17154,29 @@
       "horizon": "long",
       "strategy": "Outside timing window",
       "event": "KXIMPEACH",
-      "cost_per_pair": 0.88,
+      "cost_per_pair": 0.9,
       "legs": [
         {
-          "ticker": "KXIMPEACH-27-JUL01",
+          "ticker": "KXIMPEACH-27-JUN01",
           "side": "yes",
-          "title": "Will the President be impeached before Jul 1, 2027?",
-          "ask": 0.38
+          "title": "Will the President be impeached before Jun 1, 2027?",
+          "ask": 0.34
         },
         {
-          "ticker": "KXIMPEACH-27-OCT01",
+          "ticker": "KXIMPEACH-27-AUG01",
           "side": "no",
-          "title": "Will the President be impeached before Oct 1, 2027?",
-          "ask": 0.5
+          "title": "Will the President be impeached before Aug 1, 2027?",
+          "ask": 0.56
         }
       ]
     }
   ],
   "summary": {
-    "equity": 99934.8903,
+    "equity": 99934.9497,
     "cash": 99932.4412,
-    "net_pnl": -65.1097,
+    "net_pnl": -65.0503,
     "fees": 135.9188,
-    "drawdown": 0.0008374877691689795,
+    "drawdown": 0.0008368938799572476,
     "valuation_incomplete": false,
     "max_drawdown": 0.0030851224796567623,
     "closed": 85,
@@ -17276,8 +17290,8 @@
         "cash": 11247.2094,
         "net_transfers": -3750.0,
         "allocated_capital": 11250.0,
-        "equity": 11249.6585,
-        "net_pnl": -0.3415,
+        "equity": 11249.7179,
+        "net_pnl": -0.2821,
         "realized": -0.2106,
         "fees": 0.4106,
         "closed": 5,
@@ -17674,16 +17688,14 @@
     ]
   },
   "backfill": {
-    "at": "2026-11-28T08:48:51.339401Z",
-    "interval_hours": 8.380131380690468,
+    "at": "2026-11-28T17:28:13.332218Z",
+    "interval_hours": 8.655894772873985,
     "attempted_trades": 1,
     "complete_trades": 1,
     "failed_trades": 0,
     "backfilled_fills": 0,
-    "late_exit_trades": [
-      "T00088"
-    ],
-    "max_exit_lag_hours": 0.6301244276099734
+    "late_exit_trades": [],
+    "max_exit_lag_hours": 0
   },
   "collection_history": [
     {
@@ -18384,6 +18396,16 @@
         "T00088"
       ],
       "max_exit_lag_hours": 0.6301244276099734
+    },
+    {
+      "at": "2026-11-28T17:28:13.332218Z",
+      "interval_hours": 8.655894772873985,
+      "attempted_trades": 1,
+      "complete_trades": 1,
+      "failed_trades": 0,
+      "backfilled_fills": 0,
+      "late_exit_trades": [],
+      "max_exit_lag_hours": 0
     }
   ],
   "profit_study": {
@@ -44951,7 +44973,7 @@
                 "cost_cap": 2000,
                 "opened_at": "2026-11-25T19:06:35.602061Z",
                 "entry_completed_at": "2026-11-26T12:44:53.625454Z",
-                "replay_after": "2026-11-28T08:48:51.339401Z",
+                "replay_after": "2026-11-28T17:28:13.332218Z",
                 "exit_target_ratio": 0.05,
                 "fills": [],
                 "legs": [
@@ -44968,14 +44990,14 @@
                       "action": "sell",
                       "side": "yes",
                       "limit": 0.91,
-                      "after": "2026-11-28T08:48:51.339401Z",
+                      "after": "2026-11-28T17:28:13.332218Z",
                       "activated_at": "2026-11-26T12:44:53.625454Z",
                       "participation": 0.05,
                       "filled": 0,
                       "eligible_volume": 0,
                       "model": "touch-volume-v2"
                     },
-                    "mark": 1.0316,
+                    "mark": 1.061,
                     "unpriced": false
                   },
                   {
@@ -44991,19 +45013,19 @@
                       "action": "sell",
                       "side": "no",
                       "limit": 0.91,
-                      "after": "2026-11-28T08:48:51.339401Z",
+                      "after": "2026-11-28T17:28:13.332218Z",
                       "activated_at": "2026-11-26T12:44:53.625454Z",
                       "participation": 0.05,
                       "filled": 0,
                       "eligible_volume": 0,
                       "model": "touch-volume-v2"
                     },
-                    "mark": 1.4175,
+                    "mark": 1.4475,
                     "unpriced": false
                   }
                 ],
-                "mark": 2.4491,
-                "pnl": -0.1309,
+                "mark": 2.5085,
+                "pnl": -0.0715,
                 "reserved": 0,
                 "target_ratio": 0.05,
                 "target_profit": 0.129,
@@ -45032,7 +45054,7 @@
                 "cost_cap": 2000,
                 "opened_at": "2026-11-25T19:06:35.602061Z",
                 "entry_completed_at": "2026-11-26T12:44:53.625454Z",
-                "replay_after": "2026-11-28T08:48:51.339401Z",
+                "replay_after": "2026-11-28T17:28:13.332218Z",
                 "exit_target_ratio": 0.1,
                 "fills": [],
                 "legs": [
@@ -45049,14 +45071,14 @@
                       "action": "sell",
                       "side": "yes",
                       "limit": 0.95,
-                      "after": "2026-11-28T08:48:51.339401Z",
+                      "after": "2026-11-28T17:28:13.332218Z",
                       "activated_at": "2026-11-26T12:44:53.625454Z",
                       "participation": 0.05,
                       "filled": 0,
                       "eligible_volume": 0,
                       "model": "touch-volume-v2"
                     },
-                    "mark": 1.0316,
+                    "mark": 1.061,
                     "unpriced": false
                   },
                   {
@@ -45072,19 +45094,19 @@
                       "action": "sell",
                       "side": "no",
                       "limit": 0.95,
-                      "after": "2026-11-28T08:48:51.339401Z",
+                      "after": "2026-11-28T17:28:13.332218Z",
                       "activated_at": "2026-11-26T12:44:53.625454Z",
                       "participation": 0.05,
                       "filled": 0,
                       "eligible_volume": 0,
                       "model": "touch-volume-v2"
                     },
-                    "mark": 1.4175,
+                    "mark": 1.4475,
                     "unpriced": false
                   }
                 ],
-                "mark": 2.4491,
-                "pnl": -0.1309,
+                "mark": 2.5085,
+                "pnl": -0.0715,
                 "reserved": 0,
                 "target_ratio": 0.1,
                 "target_profit": 0.258,
@@ -45113,7 +45135,7 @@
                 "cost_cap": 2000,
                 "opened_at": "2026-11-25T19:06:35.602061Z",
                 "entry_completed_at": "2026-11-26T12:44:53.625454Z",
-                "replay_after": "2026-11-28T08:48:51.339401Z",
+                "replay_after": "2026-11-28T17:28:13.332218Z",
                 "exit_target_ratio": 0.15,
                 "fills": [],
                 "legs": [
@@ -45130,14 +45152,14 @@
                       "action": "sell",
                       "side": "yes",
                       "limit": 0.99,
-                      "after": "2026-11-28T08:48:51.339401Z",
+                      "after": "2026-11-28T17:28:13.332218Z",
                       "activated_at": "2026-11-26T12:44:53.625454Z",
                       "participation": 0.05,
                       "filled": 0,
                       "eligible_volume": 0,
                       "model": "touch-volume-v2"
                     },
-                    "mark": 1.0316,
+                    "mark": 1.061,
                     "unpriced": false
                   },
                   {
@@ -45153,19 +45175,19 @@
                       "action": "sell",
                       "side": "no",
                       "limit": 0.99,
-                      "after": "2026-11-28T08:48:51.339401Z",
+                      "after": "2026-11-28T17:28:13.332218Z",
                       "activated_at": "2026-11-26T12:44:53.625454Z",
                       "participation": 0.05,
                       "filled": 0,
                       "eligible_volume": 0,
                       "model": "touch-volume-v2"
                     },
-                    "mark": 1.4175,
+                    "mark": 1.4475,
                     "unpriced": false
                   }
                 ],
-                "mark": 2.4491,
-                "pnl": -0.1309,
+                "mark": 2.5085,
+                "pnl": -0.0715,
                 "reserved": 0,
                 "target_ratio": 0.15,
                 "target_profit": 0.387,
@@ -45194,7 +45216,7 @@
                 "cost_cap": 2000,
                 "opened_at": "2026-11-25T19:06:35.602061Z",
                 "entry_completed_at": "2026-11-26T12:44:53.625454Z",
-                "replay_after": "2026-11-28T08:48:51.339401Z",
+                "replay_after": "2026-11-28T17:28:13.332218Z",
                 "exit_target_ratio": 0.25,
                 "fills": [],
                 "legs": [
@@ -45208,7 +45230,7 @@
                     "bought": 3,
                     "sold": 0,
                     "target_unreachable": true,
-                    "mark": 1.0316,
+                    "mark": 1.061,
                     "unpriced": false
                   },
                   {
@@ -45221,12 +45243,12 @@
                     "bought": 3,
                     "sold": 0,
                     "target_unreachable": true,
-                    "mark": 1.4175,
+                    "mark": 1.4475,
                     "unpriced": false
                   }
                 ],
-                "mark": 2.4491,
-                "pnl": -0.1309,
+                "mark": 2.5085,
+                "pnl": -0.0715,
                 "reserved": 0,
                 "target_ratio": 0.25,
                 "target_profit": 0.645,
@@ -45255,7 +45277,7 @@
                 "cost_cap": 2000,
                 "opened_at": "2026-11-25T19:06:35.602061Z",
                 "entry_completed_at": "2026-11-26T12:44:53.625454Z",
-                "replay_after": "2026-11-28T08:48:51.339401Z",
+                "replay_after": "2026-11-28T17:28:13.332218Z",
                 "exit_target_ratio": 0.1,
                 "fills": [],
                 "legs": [
@@ -45272,14 +45294,14 @@
                       "action": "sell",
                       "side": "yes",
                       "limit": 0.95,
-                      "after": "2026-11-28T08:48:51.339401Z",
+                      "after": "2026-11-28T17:28:13.332218Z",
                       "activated_at": "2026-11-26T12:44:53.625454Z",
                       "participation": 0.05,
                       "filled": 0,
                       "eligible_volume": 0,
                       "model": "touch-volume-v2"
                     },
-                    "mark": 0.3438,
+                    "mark": 0.3536,
                     "unpriced": false
                   },
                   {
@@ -45295,19 +45317,19 @@
                       "action": "sell",
                       "side": "no",
                       "limit": 0.95,
-                      "after": "2026-11-28T08:48:51.339401Z",
+                      "after": "2026-11-28T17:28:13.332218Z",
                       "activated_at": "2026-11-26T12:44:53.625454Z",
                       "participation": 0.05,
                       "filled": 0,
                       "eligible_volume": 0,
                       "model": "touch-volume-v2"
                     },
-                    "mark": 0.4725,
+                    "mark": 0.4825,
                     "unpriced": false
                   }
                 ],
-                "mark": 0.8163,
-                "pnl": -0.0437,
+                "mark": 0.8361,
+                "pnl": -0.0239,
                 "reserved": 0,
                 "target_ratio": 0.1,
                 "target_profit": 0.086,
@@ -45331,7 +45353,7 @@
                 "cost_cap": 2000,
                 "opened_at": "2026-11-25T19:06:35.602061Z",
                 "entry_completed_at": "2026-11-26T12:44:53.625454Z",
-                "replay_after": "2026-11-28T08:48:51.339401Z",
+                "replay_after": "2026-11-28T17:28:13.332218Z",
                 "exit_target_ratio": 0.25,
                 "fills": [],
                 "legs": [
@@ -45345,7 +45367,7 @@
                     "bought": 2,
                     "sold": 0,
                     "target_unreachable": true,
-                    "mark": 0.6877,
+                    "mark": 0.7073,
                     "unpriced": false
                   },
                   {
@@ -45358,12 +45380,12 @@
                     "bought": 2,
                     "sold": 0,
                     "target_unreachable": true,
-                    "mark": 0.945,
+                    "mark": 0.965,
                     "unpriced": false
                   }
                 ],
-                "mark": 1.6327,
-                "pnl": -0.0873,
+                "mark": 1.6723,
+                "pnl": -0.0477,
                 "reserved": 0,
                 "target_ratio": 0.25,
                 "target_profit": 0.43,
@@ -45391,7 +45413,7 @@
       }
     ],
     "health": {
-      "at": "2026-11-28T08:48:51.339401Z",
+      "at": "2026-11-28T17:28:13.332218Z",
       "failed_histories": [],
       "blocked_slices": 0
     },
@@ -49366,8 +49388,8 @@
         "cost": 2.58,
         "fees": 0.0,
         "proceeds": 0.0,
-        "mark": 2.4491,
-        "net_pnl": -0.1309,
+        "mark": 2.5085,
+        "net_pnl": -0.0715,
         "closed": false,
         "closed_at": null,
         "hold_hours": null,
@@ -49390,8 +49412,8 @@
         "cost": 2.58,
         "fees": 0.0,
         "proceeds": 0.0,
-        "mark": 2.4491,
-        "net_pnl": -0.1309,
+        "mark": 2.5085,
+        "net_pnl": -0.0715,
         "closed": false,
         "closed_at": null,
         "hold_hours": null,
@@ -49414,8 +49436,8 @@
         "cost": 2.58,
         "fees": 0.0,
         "proceeds": 0.0,
-        "mark": 2.4491,
-        "net_pnl": -0.1309,
+        "mark": 2.5085,
+        "net_pnl": -0.0715,
         "closed": false,
         "closed_at": null,
         "hold_hours": null,
@@ -49438,8 +49460,8 @@
         "cost": 2.58,
         "fees": 0.0,
         "proceeds": 0.0,
-        "mark": 2.4491,
-        "net_pnl": -0.1309,
+        "mark": 2.5085,
+        "net_pnl": -0.0715,
         "closed": false,
         "closed_at": null,
         "hold_hours": null,
@@ -49462,8 +49484,8 @@
         "cost": 2.58,
         "fees": 0.0,
         "proceeds": 0.0,
-        "mark": 2.449,
-        "net_pnl": -0.131,
+        "mark": 2.5084,
+        "net_pnl": -0.0716,
         "closed": false,
         "closed_at": null,
         "hold_hours": null,
@@ -49552,7 +49574,7 @@
               "unreachable": 1,
               "unresolved": 1,
               "matched_marked": 34,
-              "marked_net_pnl": -52.9438,
+              "marked_net_pnl": -52.8844,
               "unpriced_or_incomplete_sources": 0,
               "worst_return": -1.0,
               "expected_shortfall_05": -1.0,
@@ -49603,7 +49625,7 @@
               "unreachable": 2,
               "unresolved": 1,
               "matched_marked": 34,
-              "marked_net_pnl": -48.0392,
+              "marked_net_pnl": -47.9798,
               "unpriced_or_incomplete_sources": 0,
               "worst_return": -1.0,
               "expected_shortfall_05": -1.0,
@@ -49654,7 +49676,7 @@
               "unreachable": 2,
               "unresolved": 1,
               "matched_marked": 34,
-              "marked_net_pnl": -51.9745,
+              "marked_net_pnl": -51.9151,
               "unpriced_or_incomplete_sources": 0,
               "worst_return": -1.0,
               "expected_shortfall_05": -1.0,
@@ -49705,7 +49727,7 @@
               "unreachable": 3,
               "unresolved": 1,
               "matched_marked": 34,
-              "marked_net_pnl": -45.9645,
+              "marked_net_pnl": -45.9051,
               "unpriced_or_incomplete_sources": 0,
               "worst_return": -1.0,
               "expected_shortfall_05": -1.0,
@@ -49756,7 +49778,7 @@
               "unreachable": 3,
               "unresolved": 1,
               "matched_marked": 34,
-              "marked_net_pnl": -45.251,
+              "marked_net_pnl": -45.1916,
               "unpriced_or_incomplete_sources": 0,
               "worst_return": -1.0,
               "expected_shortfall_05": -1.0,
@@ -49813,7 +49835,7 @@
               "unreachable": 0,
               "unresolved": 1,
               "matched_marked": 4,
-              "marked_net_pnl": -12.0593,
+              "marked_net_pnl": -11.9999,
               "unpriced_or_incomplete_sources": 0,
               "worst_return": -0.47955955212200013,
               "expected_shortfall_05": null,
@@ -49858,7 +49880,7 @@
               "unreachable": 0,
               "unresolved": 1,
               "matched_marked": 4,
-              "marked_net_pnl": -8.3993,
+              "marked_net_pnl": -8.3399,
               "unpriced_or_incomplete_sources": 0,
               "worst_return": -0.47955955212200013,
               "expected_shortfall_05": null,
@@ -49903,7 +49925,7 @@
               "unreachable": 0,
               "unresolved": 1,
               "matched_marked": 4,
-              "marked_net_pnl": -7.4193,
+              "marked_net_pnl": -7.3599,
               "unpriced_or_incomplete_sources": 0,
               "worst_return": -0.47955955212200013,
               "expected_shortfall_05": null,
@@ -49948,7 +49970,7 @@
               "unreachable": 1,
               "unresolved": 1,
               "matched_marked": 4,
-              "marked_net_pnl": -3.4893,
+              "marked_net_pnl": -3.4299,
               "unpriced_or_incomplete_sources": 0,
               "worst_return": -0.47955955212200013,
               "expected_shortfall_05": null,
@@ -49993,7 +50015,7 @@
               "unreachable": 1,
               "unresolved": 1,
               "matched_marked": 4,
-              "marked_net_pnl": -7.1994,
+              "marked_net_pnl": -7.14,
               "unpriced_or_incomplete_sources": 0,
               "worst_return": -0.47955955212200013,
               "expected_shortfall_05": null,
@@ -51691,7 +51713,7 @@
               "unreachable": 1,
               "unresolved": 1,
               "matched_marked": 3,
-              "marked_net_pnl": -1.2508,
+              "marked_net_pnl": -1.1914,
               "unpriced_or_incomplete_sources": 0,
               "worst_return": -0.1257282385195339,
               "expected_shortfall_05": null,
@@ -51736,7 +51758,7 @@
               "unreachable": 2,
               "unresolved": 1,
               "matched_marked": 3,
-              "marked_net_pnl": -1.2508,
+              "marked_net_pnl": -1.1914,
               "unpriced_or_incomplete_sources": 0,
               "worst_return": -0.1257282385195339,
               "expected_shortfall_05": null,
@@ -51781,7 +51803,7 @@
               "unreachable": 2,
               "unresolved": 1,
               "matched_marked": 3,
-              "marked_net_pnl": -1.2508,
+              "marked_net_pnl": -1.1914,
               "unpriced_or_incomplete_sources": 0,
               "worst_return": -0.1257282385195339,
               "expected_shortfall_05": null,
@@ -51826,7 +51848,7 @@
               "unreachable": 3,
               "unresolved": 1,
               "matched_marked": 3,
-              "marked_net_pnl": -1.2508,
+              "marked_net_pnl": -1.1914,
               "unpriced_or_incomplete_sources": 0,
               "worst_return": -0.1257282385195339,
               "expected_shortfall_05": null,
@@ -51871,7 +51893,7 @@
               "unreachable": 3,
               "unresolved": 1,
               "matched_marked": 3,
-              "marked_net_pnl": -1.251,
+              "marked_net_pnl": -1.1916,
               "unpriced_or_incomplete_sources": 0,
               "worst_return": -0.1257282385195339,
               "expected_shortfall_05": null,
@@ -51919,7 +51941,7 @@
               "unreachable": 0,
               "unresolved": 1,
               "matched_marked": 1,
-              "marked_net_pnl": -0.1309,
+              "marked_net_pnl": -0.0715,
               "unpriced_or_incomplete_sources": 0,
               "worst_return": null,
               "expected_shortfall_05": null,
@@ -51961,7 +51983,7 @@
               "unreachable": 0,
               "unresolved": 1,
               "matched_marked": 1,
-              "marked_net_pnl": -0.1309,
+              "marked_net_pnl": -0.0715,
               "unpriced_or_incomplete_sources": 0,
               "worst_return": null,
               "expected_shortfall_05": null,
@@ -52003,7 +52025,7 @@
               "unreachable": 0,
               "unresolved": 1,
               "matched_marked": 1,
-              "marked_net_pnl": -0.1309,
+              "marked_net_pnl": -0.0715,
               "unpriced_or_incomplete_sources": 0,
               "worst_return": null,
               "expected_shortfall_05": null,
@@ -52045,7 +52067,7 @@
               "unreachable": 1,
               "unresolved": 1,
               "matched_marked": 1,
-              "marked_net_pnl": -0.1309,
+              "marked_net_pnl": -0.0715,
               "unpriced_or_incomplete_sources": 0,
               "worst_return": null,
               "expected_shortfall_05": null,
@@ -52087,7 +52109,7 @@
               "unreachable": 1,
               "unresolved": 1,
               "matched_marked": 1,
-              "marked_net_pnl": -0.131,
+              "marked_net_pnl": -0.0716,
               "unpriced_or_incomplete_sources": 0,
               "worst_return": null,
               "expected_shortfall_05": null,
