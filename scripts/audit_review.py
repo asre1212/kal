@@ -46,7 +46,7 @@ def stats(trades):
         effective_events=1/sum(w*w for w in weights) if weights else 0,
         largest_event_weight=max(weights,default=0),event_outlay=dict(groups))
 
-def main():
+def main(actions_file='2026-11-20-actions.json'):
     s=json.loads((ROOT/'data/state.json').read_text());cfg=s['config'];end=ts(s['updated_at']);start=end-14*86400
     trades=s['trades'];obs=[json.loads(line) for p in sorted((ROOT/'data/observations').glob('*.jsonl')) for line in p.read_text().splitlines()]
     prints={};missing=[];fees_bad=[];balances_bad=[];order_bad=[];cap_bad=[];count=0
@@ -108,7 +108,7 @@ def main():
             remaining_contracts=sum(l['bought']-l['sold'] for t in slices for l in t['legs']),
             open_mark=money(sum(r['mark'] for r in rows if not r['closed']))))
     hist=s['collection_history'];after8=[h for h in hist if h['at']>'2026-11-08T16:07:23Z'];gaps=[h['interval_hours'] for h in after8]
-    runs=json.loads((ROOT/'data/research/2026-11-20-actions.json').read_text());scheduled=sorted([r for r in runs if r['event']=='schedule' and r['created_at']>'2026-11-08T16:07:23Z'],key=lambda r:r['created_at'])
+    runs=json.loads((ROOT/'data/research'/actions_file).read_text());scheduled=sorted([r for r in runs if r['event']=='schedule' and r['created_at']>'2026-11-08T16:07:23Z'],key=lambda r:r['created_at'])
     # Lower bound: delay from the most recent due cron slot. Actual originating slot is not exposed by run metadata.
     delays=[]
     for r in scheduled:
@@ -152,6 +152,6 @@ def main():
         matched_execution_pairs=paired,
         spread_estimate=dict(taker_entry_midpoint_drag=money(spread),matched_buy_fills=matched,unmatched_buy_fills=not_matched,note='Half-spread plus entry depth cost versus observed midpoint, excludes exit spread; not causal slippage. Maker adverse selection and total round-trip spread cannot be isolated.'),
         stress=dict(all_open_marks_to_zero_equity=money(s['summary']['equity']-sum(t['mark'] for t in trades if t['status'] not in ['closed','cancelled'])),double_realized_fees_equity=money(s['summary']['equity']-s['summary']['fees'])),
-        covariance_note='15 calendar entry dates span only 14 elapsed days: insufficient for stable covariance or day-cluster confidence intervals. BTC daily events share common price dynamics; CPI repeats are one event. Event blocks are identifiers, not proof of independence. No covariance-based allocation, annualized ratios or Kelly.')
+        covariance_note='Sparse overlapping entry dates and changing opportunity selection do not support a stable predictive covariance estimate. BTC daily events share common price dynamics; CPI repeats are one event. Event blocks are identifiers, not proof of independence. No covariance-based allocation, annualized ratios or Kelly.')
 
 if __name__=='__main__':print(json.dumps(main(),indent=2,allow_nan=False))

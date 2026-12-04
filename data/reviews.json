@@ -737,5 +737,70 @@
         "https://docs.github.com/en/actions/reference/workflows-and-actions/events-that-trigger-workflows#schedule"
       ]
     }
+  },
+  {
+    "at": "2026-12-04T20:39:17Z",
+    "type": "BIWEEKLY STRATEGY REVIEW",
+    "version": "limit-replay-v6-exit-only",
+    "title": "PAUSE new trades; no trial extension; monitor exits",
+    "summary": "December 4, 4:08 AM Eastern snapshot: equity $99,919.20, net \u2212$80.80; 90 closures / 31 event IDs. Equity fell $27.73 since the prior review snapshot. Delayed collection remains the main operational weakness. All five exit targets have negative completed and all-position P&L; no winner.",
+    "decisions": [
+      "PAUSE all new trade baskets prospectively (v6). Existing orders and positions retain their entry versions and continue exit management. No loss erasure or reallocation.",
+      "KEEP 8h requested cadence for monitoring; it is not a reliable execution clock. Last interval 21.90h; recent maximum 28.46h. No unresolved history failures, but executable stops cannot be reconstructed from prints or candles.",
+      "KEEP profit-targets-v1 frozen for existing cohorts. All five alternatives lose money on both common completed and all-position marks. No target promotion, Kelly sizing or optimized allocation.",
+      "NO EXTENSION of the original entry trial ending Dec 6, 2026 at 10:29 AM Eastern. Continue monitoring residual exits and separate biweekly reviews. A future phase requires explicit prospective registration and execution validation."
+    ],
+    "report_path": "reviews/2026-12-04.html",
+    "evidence": {
+      "source_commit": "7a827c9ebfc353c46500c1cae5d116cbb83d4f1b",
+      "snapshot": "2026-12-04T09:08:13.971572Z",
+      "full_evidence": "docs/reviews/2026-12-04.json",
+      "recent_cadence": {
+        "checks": 25,
+        "median_hours": 12.283929142223464,
+        "max_hours": 28.46219965517521,
+        "over9h": 18,
+        "history_failures": 0
+      },
+      "audit": {
+        "cash_differences": {
+          "day_maker": 0.0,
+          "day_taker": 0.0,
+          "month_maker": 0.0,
+          "month_taker": 0.0,
+          "long_maker": 0.0,
+          "long_taker": 0.0
+        },
+        "accounting_errors": [],
+        "fee_errors": [],
+        "sequence_errors": [],
+        "cap_errors": [],
+        "max_entry_outlay": 220.0231,
+        "archived_observations": 69,
+        "archived_unique_prints": 56328,
+        "backfilled_fills_checked": 583,
+        "missing_prints": [],
+        "split_errors": [],
+        "target_errors": []
+      },
+      "exact_change": {
+        "from": "limit-replay-v5-pause-intraday",
+        "to": "limit-replay-v6-exit-only",
+        "added_pauses": [
+          "month_maker",
+          "month_taker",
+          "long_maker",
+          "long_taker"
+        ],
+        "capital": 100000,
+        "combined_trade_cap": 2000,
+        "poll_minutes": 480,
+        "targets": "unchanged",
+        "trial_end": "unchanged"
+      },
+      "next_period_hypothesis": "Exit-only monitoring will resolve outstanding exposure without increasing risk; no claim of an economic edge.",
+      "reversal_evidence": "A new phase requires reliable executable-book capture and exit timing over at least seven days, no unrecovered history gaps, cost/queue sensitivity and held-out validation across less-correlated events. Do not resume merely because P&L or a p-value improves.",
+      "limitations": "Snapshot was 11.5h old at review; marks are estimates. Event IDs are not independent observations. Completed-only selection, partial-entry exclusions and repeated reviews remain confounded."
+    }
   }
 ]

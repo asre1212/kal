@@ -106,3 +106,7 @@ Owner-directed hypothetical allocation: 50% same-day, 25% about-one-month, 25% 6
 The original entry trial ends **December 6, 2026 at 10:29 AM Eastern**. Entries stop automatically then; existing exits continue. The December 4 biweekly review must explicitly decide whether to register a new phase or retain exit-only monitoring. No capital/history reset or automatic extension. Biweekly reviews remain separate from collection cadence.
 
 `python scripts/audit_review.py` reproduces accounting, source-print and diagnostic checks on the current ledger. The frozen November 20 audit is `docs/reviews/2026-11-20.json`, with source commit and captured Actions evidence in `data/research/2026-11-20-actions.json`. To reproduce that dated snapshot, use its source commit’s data with this audit script. No market requests or orders are made by the audit.
+
+## December 4 review and trial decision
+
+[Full review](https://asre1212.github.io/kal/reviews/2026-12-04.html). Version `limit-replay-v6-exit-only` pauses creation of all new baskets. Existing orders and positions continue their original management. The December 6, 10:29 AM Eastern boundary is unchanged; **no extension or new phase** is registered. Eight-hour collection and biweekly reviews continue for residual exits. Capital, owner allocation, fees, all historical fills and `profit-targets-v1` remain unchanged. Resumption requires a new prospective validation phase with reliable execution evidence.
