@@ -2,7 +2,7 @@
   "schema": 1,
   "started_at": "2026-11-06T15:29:05.429626Z",
   "trial_end": "2026-12-06T15:29:05.429626Z",
-  "updated_at": "2026-12-06T17:46:17.316881Z",
+  "updated_at": "2026-12-07T09:41:49.901914Z",
   "buckets": {
     "day_maker": {
       "horizon": "day",
@@ -17914,9 +17914,25 @@
         "long_maker": 11249.6226,
         "long_taker": 11248.154
       }
+    },
+    {
+      "at": "2026-12-07T09:41:49.901914Z",
+      "equity": 99894.3866,
+      "cash": 99894.3866,
+      "fees": 139.6734,
+      "drawdown": 0.0012424492248244681,
+      "valuation_incomplete": false,
+      "buckets": {
+        "day_maker": 22520.6977,
+        "day_taker": 22577.8887,
+        "month_maker": 11193.0784,
+        "month_taker": 11104.9452,
+        "long_maker": 11249.6226,
+        "long_taker": 11248.154
+      }
     }
   ],
-  "runs": 75,
+  "runs": 76,
   "reviews": [
     {
       "at": "2026-11-06T16:00:48.499468Z",
@@ -18748,23 +18764,19 @@
   ],
   "health": {
     "backfill": {
-      "at": "2026-12-06T17:46:15.846548Z",
-      "interval_hours": 9.070371684564485,
-      "attempted_trades": 1,
-      "complete_trades": 1,
+      "at": "2026-12-07T09:41:49.659266Z",
+      "interval_hours": 15.925650662581125,
+      "attempted_trades": 0,
+      "complete_trades": 0,
       "failed_trades": 0,
       "backfilled_fills": 0,
-      "late_exit_trades": [
-        "T00094",
-        "T00098",
-        "T00102"
-      ],
-      "max_exit_lag_hours": 6.534532766739527
+      "late_exit_trades": [],
+      "max_exit_lag_hours": 0
     },
     "errors": [],
     "data_gap": true,
-    "market_count": 1143,
-    "book_count": 12,
+    "market_count": 1147,
+    "book_count": 8,
     "requested_interval_minutes": 480,
     "status": "ok",
     "note": "8-hour snapshot collection with chronological resting-limit replay. Market stops/time exits require observed books; GitHub schedules may be delayed."
@@ -18773,20 +18785,40 @@
     {
       "horizon": "day",
       "strategy": "Threshold strangle",
-      "event": "KXBTCD-26DEC0617",
-      "cost_per_pair": 0.39,
+      "event": "KXBTCD-26DEC0717",
+      "cost_per_pair": 0.47,
       "legs": [
         {
-          "ticker": "KXBTCD-26DEC0617-T45999.99",
+          "ticker": "KXBTCD-26DEC0717-T46999.99",
           "side": "no",
-          "title": "Bitcoin price on Dec 6, 2026?",
-          "ask": 0.33
+          "title": "Bitcoin price on Dec 7, 2026?",
+          "ask": 0.27
         },
         {
-          "ticker": "KXBTCD-26DEC0617-T47999.99",
+          "ticker": "KXBTCD-26DEC0717-T49999.99",
           "side": "yes",
-          "title": "Bitcoin price on Dec 6, 2026?",
-          "ask": 0.06
+          "title": "Bitcoin price on Dec 7, 2026?",
+          "ask": 0.2
+        }
+      ]
+    },
+    {
+      "horizon": "month",
+      "strategy": "Threshold strangle",
+      "event": "KXCPIYOY-26DEC",
+      "cost_per_pair": 0.42,
+      "legs": [
+        {
+          "ticker": "KXCPIYOY-26DEC-T3.3",
+          "side": "no",
+          "title": "Will the rate of CPI inflation be above 3.3% for the year ending in December 2026?",
+          "ask": 0.34
+        },
+        {
+          "ticker": "KXCPIYOY-26DEC-T3.8",
+          "side": "yes",
+          "title": "Will the rate of CPI inflation be above 3.8% for the year ending in December 2026?",
+          "ask": 0.08
         }
       ]
     },
@@ -18794,7 +18826,7 @@
       "horizon": "month",
       "strategy": "Threshold strangle",
       "event": "KXCPI-26DEC",
-      "cost_per_pair": 0.51,
+      "cost_per_pair": 0.5,
       "legs": [
         {
           "ticker": "KXCPI-26DEC-T-0.1",
@@ -18806,27 +18838,7 @@
           "ticker": "KXCPI-26DEC-T0.1",
           "side": "yes",
           "title": "Will CPI rise more than 0.1% in December 2026?",
-          "ask": 0.27
-        }
-      ]
-    },
-    {
-      "horizon": "month",
-      "strategy": "Threshold strangle",
-      "event": "KXCPIYOY-26DEC",
-      "cost_per_pair": 0.38,
-      "legs": [
-        {
-          "ticker": "KXCPIYOY-26DEC-T3.3",
-          "side": "no",
-          "title": "Will the rate of CPI inflation be above 3.3% for the year ending in December 2026?",
-          "ask": 0.32
-        },
-        {
-          "ticker": "KXCPIYOY-26DEC-T3.8",
-          "side": "yes",
-          "title": "Will the rate of CPI inflation be above 3.8% for the year ending in December 2026?",
-          "ask": 0.06
+          "ask": 0.26
         }
       ]
     },
@@ -18834,7 +18846,7 @@
       "horizon": "long",
       "strategy": "Outside timing window",
       "event": "KXIMPEACH",
-      "cost_per_pair": 0.88,
+      "cost_per_pair": 0.92,
       "legs": [
         {
           "ticker": "KXIMPEACH-27-JUL01",
@@ -18843,10 +18855,10 @@
           "ask": 0.36
         },
         {
-          "ticker": "KXIMPEACH-27-OCT01",
+          "ticker": "KXIMPEACH-27-AUG01",
           "side": "no",
-          "title": "Will the President be impeached before Oct 1, 2027?",
-          "ask": 0.52
+          "title": "Will the President be impeached before Aug 1, 2027?",
+          "ask": 0.56
         }
       ]
     }
@@ -19400,18 +19412,14 @@
     ]
   },
   "backfill": {
-    "at": "2026-12-06T17:46:15.846548Z",
-    "interval_hours": 9.070371684564485,
-    "attempted_trades": 1,
-    "complete_trades": 1,
+    "at": "2026-12-07T09:41:49.659266Z",
+    "interval_hours": 15.925650662581125,
+    "attempted_trades": 0,
+    "complete_trades": 0,
     "failed_trades": 0,
     "backfilled_fills": 0,
-    "late_exit_trades": [
-      "T00094",
-      "T00098",
-      "T00102"
-    ],
-    "max_exit_lag_hours": 6.534532766739527
+    "late_exit_trades": [],
+    "max_exit_lag_hours": 0
   },
   "collection_history": [
     {
@@ -20262,6 +20270,16 @@
         "T00102"
       ],
       "max_exit_lag_hours": 6.534532766739527
+    },
+    {
+      "at": "2026-12-07T09:41:49.659266Z",
+      "interval_hours": 15.925650662581125,
+      "attempted_trades": 0,
+      "complete_trades": 0,
+      "failed_trades": 0,
+      "backfilled_fills": 0,
+      "late_exit_trades": [],
+      "max_exit_lag_hours": 0
     }
   ],
   "profit_study": {
@@ -51582,7 +51600,7 @@
       }
     ],
     "health": {
-      "at": "2026-12-06T17:46:15.846548Z",
+      "at": "2026-12-07T09:41:49.659266Z",
       "failed_histories": [],
       "blocked_slices": 0
     },
