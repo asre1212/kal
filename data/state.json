@@ -2,7 +2,7 @@
   "schema": 1,
   "started_at": "2026-11-06T15:29:05.429626Z",
   "trial_end": "2026-12-06T15:29:05.429626Z",
-  "updated_at": "2026-12-08T05:35:56.861010Z",
+  "updated_at": "2026-12-08T21:16:34.601135Z",
   "buckets": {
     "day_maker": {
       "horizon": "day",
@@ -17946,9 +17946,25 @@
         "long_maker": 11249.6226,
         "long_taker": 11248.154
       }
+    },
+    {
+      "at": "2026-12-08T21:16:34.601135Z",
+      "equity": 99894.3866,
+      "cash": 99894.3866,
+      "fees": 139.6734,
+      "drawdown": 0.0012424492248244681,
+      "valuation_incomplete": false,
+      "buckets": {
+        "day_maker": 22520.6977,
+        "day_taker": 22577.8887,
+        "month_maker": 11193.0784,
+        "month_taker": 11104.9452,
+        "long_maker": 11249.6226,
+        "long_taker": 11248.154
+      }
     }
   ],
-  "runs": 77,
+  "runs": 78,
   "reviews": [
     {
       "at": "2026-11-06T16:00:48.499468Z",
@@ -18780,8 +18796,8 @@
   ],
   "health": {
     "backfill": {
-      "at": "2026-12-08T05:35:56.565301Z",
-      "interval_hours": 19.901850940850046,
+      "at": "2026-12-08T21:16:34.170983Z",
+      "interval_hours": 15.677030547923511,
       "attempted_trades": 0,
       "complete_trades": 0,
       "failed_trades": 0,
@@ -18791,50 +18807,30 @@
     },
     "errors": [],
     "data_gap": true,
-    "market_count": 1240,
-    "book_count": 8,
+    "market_count": 1084,
+    "book_count": 6,
     "requested_interval_minutes": 480,
     "status": "ok",
     "note": "8-hour snapshot collection with chronological resting-limit replay. Market stops/time exits require observed books; GitHub schedules may be delayed."
   },
   "candidates": [
     {
-      "horizon": "day",
-      "strategy": "Threshold strangle",
-      "event": "KXBTCD-26DEC0817",
-      "cost_per_pair": 0.46,
-      "legs": [
-        {
-          "ticker": "KXBTCD-26DEC0817-T44999.99",
-          "side": "no",
-          "title": "Bitcoin price on Dec 8, 2026?",
-          "ask": 0.11
-        },
-        {
-          "ticker": "KXBTCD-26DEC0817-T47999.99",
-          "side": "yes",
-          "title": "Bitcoin price on Dec 8, 2026?",
-          "ask": 0.35
-        }
-      ]
-    },
-    {
       "horizon": "month",
       "strategy": "Threshold strangle",
       "event": "KXCPIYOY-26DEC",
-      "cost_per_pair": 0.45,
+      "cost_per_pair": 0.4,
       "legs": [
         {
           "ticker": "KXCPIYOY-26DEC-T3.3",
           "side": "no",
           "title": "Will the rate of CPI inflation be above 3.3% for the year ending in December 2026?",
-          "ask": 0.4
+          "ask": 0.36
         },
         {
           "ticker": "KXCPIYOY-26DEC-T3.8",
           "side": "yes",
           "title": "Will the rate of CPI inflation be above 3.8% for the year ending in December 2026?",
-          "ask": 0.05
+          "ask": 0.04
         }
       ]
     },
@@ -18842,19 +18838,19 @@
       "horizon": "month",
       "strategy": "Threshold strangle",
       "event": "KXCPI-26DEC",
-      "cost_per_pair": 0.47,
+      "cost_per_pair": 0.41,
       "legs": [
         {
           "ticker": "KXCPI-26DEC-T-0.1",
           "side": "no",
           "title": "Will CPI rise more than -0.1% in December 2026?",
-          "ask": 0.33
+          "ask": 0.28
         },
         {
           "ticker": "KXCPI-26DEC-T0.1",
           "side": "yes",
           "title": "Will CPI rise more than 0.1% in December 2026?",
-          "ask": 0.14
+          "ask": 0.13
         }
       ]
     },
@@ -19428,8 +19424,8 @@
     ]
   },
   "backfill": {
-    "at": "2026-12-08T05:35:56.565301Z",
-    "interval_hours": 19.901850940850046,
+    "at": "2026-12-08T21:16:34.170983Z",
+    "interval_hours": 15.677030547923511,
     "attempted_trades": 0,
     "complete_trades": 0,
     "failed_trades": 0,
@@ -20300,6 +20296,16 @@
     {
       "at": "2026-12-08T05:35:56.565301Z",
       "interval_hours": 19.901850940850046,
+      "attempted_trades": 0,
+      "complete_trades": 0,
+      "failed_trades": 0,
+      "backfilled_fills": 0,
+      "late_exit_trades": [],
+      "max_exit_lag_hours": 0
+    },
+    {
+      "at": "2026-12-08T21:16:34.170983Z",
+      "interval_hours": 15.677030547923511,
       "attempted_trades": 0,
       "complete_trades": 0,
       "failed_trades": 0,
@@ -51626,7 +51632,7 @@
       }
     ],
     "health": {
-      "at": "2026-12-08T05:35:56.565301Z",
+      "at": "2026-12-08T21:16:34.170983Z",
       "failed_histories": [],
       "blocked_slices": 0
     },
