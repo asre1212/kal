@@ -2,7 +2,7 @@
   "schema": 1,
   "started_at": "2026-11-06T15:29:05.429626Z",
   "trial_end": "2026-12-06T15:29:05.429626Z",
-  "updated_at": "2026-12-08T21:16:34.601135Z",
+  "updated_at": "2026-12-09T12:34:45.497040Z",
   "buckets": {
     "day_maker": {
       "horizon": "day",
@@ -17962,9 +17962,25 @@
         "long_maker": 11249.6226,
         "long_taker": 11248.154
       }
+    },
+    {
+      "at": "2026-12-09T12:34:45.497040Z",
+      "equity": 99894.3866,
+      "cash": 99894.3866,
+      "fees": 139.6734,
+      "drawdown": 0.0012424492248244681,
+      "valuation_incomplete": false,
+      "buckets": {
+        "day_maker": 22520.6977,
+        "day_taker": 22577.8887,
+        "month_maker": 11193.0784,
+        "month_taker": 11104.9452,
+        "long_maker": 11249.6226,
+        "long_taker": 11248.154
+      }
     }
   ],
-  "runs": 78,
+  "runs": 79,
   "reviews": [
     {
       "at": "2026-11-06T16:00:48.499468Z",
@@ -18796,8 +18812,8 @@
   ],
   "health": {
     "backfill": {
-      "at": "2026-12-08T21:16:34.170983Z",
-      "interval_hours": 15.677030547923511,
+      "at": "2026-12-09T12:34:45.167908Z",
+      "interval_hours": 15.302935214771164,
       "attempted_trades": 0,
       "complete_trades": 0,
       "failed_trades": 0,
@@ -18807,24 +18823,64 @@
     },
     "errors": [],
     "data_gap": true,
-    "market_count": 1084,
-    "book_count": 6,
+    "market_count": 1304,
+    "book_count": 10,
     "requested_interval_minutes": 480,
     "status": "ok",
     "note": "8-hour snapshot collection with chronological resting-limit replay. Market stops/time exits require observed books; GitHub schedules may be delayed."
   },
   "candidates": [
     {
+      "horizon": "day",
+      "strategy": "Threshold strangle",
+      "event": "KXBTCD-26DEC0917",
+      "cost_per_pair": 0.47,
+      "legs": [
+        {
+          "ticker": "KXBTCD-26DEC0917-T47499.99",
+          "side": "no",
+          "title": "Bitcoin price on Dec 9, 2026?",
+          "ask": 0.2
+        },
+        {
+          "ticker": "KXBTCD-26DEC0917-T49999.99",
+          "side": "yes",
+          "title": "Bitcoin price on Dec 9, 2026?",
+          "ask": 0.27
+        }
+      ]
+    },
+    {
+      "horizon": "month",
+      "strategy": "Threshold strangle",
+      "event": "KXCPI-26DEC",
+      "cost_per_pair": 0.43,
+      "legs": [
+        {
+          "ticker": "KXCPI-26DEC-T-0.1",
+          "side": "no",
+          "title": "Will CPI rise more than -0.1% in December 2026?",
+          "ask": 0.32
+        },
+        {
+          "ticker": "KXCPI-26DEC-T0.1",
+          "side": "yes",
+          "title": "Will CPI rise more than 0.1% in December 2026?",
+          "ask": 0.11
+        }
+      ]
+    },
+    {
       "horizon": "month",
       "strategy": "Threshold strangle",
       "event": "KXCPIYOY-26DEC",
-      "cost_per_pair": 0.4,
+      "cost_per_pair": 0.35,
       "legs": [
         {
           "ticker": "KXCPIYOY-26DEC-T3.3",
           "side": "no",
           "title": "Will the rate of CPI inflation be above 3.3% for the year ending in December 2026?",
-          "ask": 0.36
+          "ask": 0.31
         },
         {
           "ticker": "KXCPIYOY-26DEC-T3.8",
@@ -18835,42 +18891,42 @@
       ]
     },
     {
-      "horizon": "month",
-      "strategy": "Threshold strangle",
-      "event": "KXCPI-26DEC",
-      "cost_per_pair": 0.41,
-      "legs": [
-        {
-          "ticker": "KXCPI-26DEC-T-0.1",
-          "side": "no",
-          "title": "Will CPI rise more than -0.1% in December 2026?",
-          "ask": 0.28
-        },
-        {
-          "ticker": "KXCPI-26DEC-T0.1",
-          "side": "yes",
-          "title": "Will CPI rise more than 0.1% in December 2026?",
-          "ask": 0.13
-        }
-      ]
-    },
-    {
       "horizon": "long",
       "strategy": "Outside timing window",
       "event": "KXIMPEACH",
-      "cost_per_pair": 0.91,
+      "cost_per_pair": 0.9,
       "legs": [
         {
           "ticker": "KXIMPEACH-27-JUL01",
           "side": "yes",
           "title": "Will the President be impeached before Jul 1, 2027?",
-          "ask": 0.38
+          "ask": 0.37
         },
         {
           "ticker": "KXIMPEACH-27-AUG01",
           "side": "no",
           "title": "Will the President be impeached before Aug 1, 2027?",
           "ask": 0.53
+        }
+      ]
+    },
+    {
+      "horizon": "long",
+      "strategy": "Threshold strangle",
+      "event": "KXCPI-27AUG",
+      "cost_per_pair": 0.11,
+      "legs": [
+        {
+          "ticker": "KXCPI-27AUG-T-0.5",
+          "side": "no",
+          "title": "Will CPI rise more than -0.5% in August 2027?",
+          "ask": 0.03
+        },
+        {
+          "ticker": "KXCPI-27AUG-T0.8",
+          "side": "yes",
+          "title": "Will CPI rise more than 0.8% in August 2027?",
+          "ask": 0.08
         }
       ]
     }
@@ -19424,8 +19480,8 @@
     ]
   },
   "backfill": {
-    "at": "2026-12-08T21:16:34.170983Z",
-    "interval_hours": 15.677030547923511,
+    "at": "2026-12-09T12:34:45.167908Z",
+    "interval_hours": 15.302935214771164,
     "attempted_trades": 0,
     "complete_trades": 0,
     "failed_trades": 0,
@@ -20306,6 +20362,16 @@
     {
       "at": "2026-12-08T21:16:34.170983Z",
       "interval_hours": 15.677030547923511,
+      "attempted_trades": 0,
+      "complete_trades": 0,
+      "failed_trades": 0,
+      "backfilled_fills": 0,
+      "late_exit_trades": [],
+      "max_exit_lag_hours": 0
+    },
+    {
+      "at": "2026-12-09T12:34:45.167908Z",
+      "interval_hours": 15.302935214771164,
       "attempted_trades": 0,
       "complete_trades": 0,
       "failed_trades": 0,
@@ -51632,7 +51698,7 @@
       }
     ],
     "health": {
-      "at": "2026-12-08T21:16:34.170983Z",
+      "at": "2026-12-09T12:34:45.167908Z",
       "failed_histories": [],
       "blocked_slices": 0
     },
