@@ -2,7 +2,7 @@
   "schema": 1,
   "started_at": "2026-11-06T15:29:05.429626Z",
   "trial_end": "2026-12-06T15:29:05.429626Z",
-  "updated_at": "2026-12-10T06:42:54.073227Z",
+  "updated_at": "2026-12-11T02:30:06.313747Z",
   "buckets": {
     "day_maker": {
       "horizon": "day",
@@ -17994,9 +17994,25 @@
         "long_maker": 11249.6226,
         "long_taker": 11248.154
       }
+    },
+    {
+      "at": "2026-12-11T02:30:06.313747Z",
+      "equity": 99894.3866,
+      "cash": 99894.3866,
+      "fees": 139.6734,
+      "drawdown": 0.0012424492248244681,
+      "valuation_incomplete": false,
+      "buckets": {
+        "day_maker": 22520.6977,
+        "day_taker": 22577.8887,
+        "month_maker": 11193.0784,
+        "month_taker": 11104.9452,
+        "long_maker": 11249.6226,
+        "long_taker": 11248.154
+      }
     }
   ],
-  "runs": 80,
+  "runs": 81,
   "reviews": [
     {
       "at": "2026-11-06T16:00:48.499468Z",
@@ -18828,8 +18844,8 @@
   ],
   "health": {
     "backfill": {
-      "at": "2026-12-10T06:42:53.751192Z",
-      "interval_hours": 18.135626153416105,
+      "at": "2026-12-11T02:30:06.028396Z",
+      "interval_hours": 19.786654213733144,
       "attempted_trades": 0,
       "complete_trades": 0,
       "failed_trades": 0,
@@ -18839,70 +18855,30 @@
     },
     "errors": [],
     "data_gap": true,
-    "market_count": 897,
-    "book_count": 12,
+    "market_count": 979,
+    "book_count": 8,
     "requested_interval_minutes": 480,
     "status": "ok",
     "note": "8-hour snapshot collection with chronological resting-limit replay. Market stops/time exits require observed books; GitHub schedules may be delayed."
   },
   "candidates": [
     {
-      "horizon": "day",
-      "strategy": "Threshold strangle",
-      "event": "KXCPIYOY-26NOV",
-      "cost_per_pair": 0.37,
-      "legs": [
-        {
-          "ticker": "KXCPIYOY-26NOV-T3.6",
-          "side": "no",
-          "title": "Will the rate of CPI inflation be above 3.6% for the year ending in November 2026?",
-          "ask": 0.31
-        },
-        {
-          "ticker": "KXCPIYOY-26NOV-T3.8",
-          "side": "yes",
-          "title": "Will the rate of CPI inflation be above 3.8% for the year ending in November 2026?",
-          "ask": 0.06
-        }
-      ]
-    },
-    {
-      "horizon": "day",
-      "strategy": "Threshold strangle",
-      "event": "KXCPI-26NOV",
-      "cost_per_pair": 0.35,
-      "legs": [
-        {
-          "ticker": "KXCPI-26NOV-T-0.2",
-          "side": "no",
-          "title": "Will CPI rise more than -0.2% in November 2026?",
-          "ask": 0.28
-        },
-        {
-          "ticker": "KXCPI-26NOV-T0.0",
-          "side": "yes",
-          "title": "Will CPI rise more than 0.0% in November 2026?",
-          "ask": 0.07
-        }
-      ]
-    },
-    {
       "horizon": "month",
       "strategy": "Threshold strangle",
       "event": "KXCPI-26DEC",
-      "cost_per_pair": 0.52,
+      "cost_per_pair": 0.43,
       "legs": [
         {
           "ticker": "KXCPI-26DEC-T-0.1",
           "side": "no",
           "title": "Will CPI rise more than -0.1% in December 2026?",
-          "ask": 0.27
+          "ask": 0.31
         },
         {
           "ticker": "KXCPI-26DEC-T0.1",
           "side": "yes",
           "title": "Will CPI rise more than 0.1% in December 2026?",
-          "ask": 0.25
+          "ask": 0.12
         }
       ]
     },
@@ -18910,19 +18886,19 @@
       "horizon": "month",
       "strategy": "Threshold strangle",
       "event": "KXCPIYOY-26DEC",
-      "cost_per_pair": 0.34,
+      "cost_per_pair": 0.35,
       "legs": [
         {
           "ticker": "KXCPIYOY-26DEC-T3.3",
           "side": "no",
           "title": "Will the rate of CPI inflation be above 3.3% for the year ending in December 2026?",
-          "ask": 0.29
+          "ask": 0.33
         },
         {
           "ticker": "KXCPIYOY-26DEC-T3.8",
           "side": "yes",
           "title": "Will the rate of CPI inflation be above 3.8% for the year ending in December 2026?",
-          "ask": 0.05
+          "ask": 0.02
         }
       ]
     },
@@ -18930,19 +18906,19 @@
       "horizon": "long",
       "strategy": "Outside timing window",
       "event": "KXIMPEACH",
-      "cost_per_pair": 0.84,
+      "cost_per_pair": 0.85,
       "legs": [
         {
           "ticker": "KXIMPEACH-27-JUL01",
           "side": "yes",
           "title": "Will the President be impeached before Jul 1, 2027?",
-          "ask": 0.38
+          "ask": 0.37
         },
         {
           "ticker": "KXIMPEACH-27-OCT01",
           "side": "no",
           "title": "Will the President be impeached before Oct 1, 2027?",
-          "ask": 0.46
+          "ask": 0.48
         }
       ]
     },
@@ -18950,7 +18926,7 @@
       "horizon": "long",
       "strategy": "Threshold strangle",
       "event": "KXCPI-27AUG",
-      "cost_per_pair": 0.11,
+      "cost_per_pair": 0.12,
       "legs": [
         {
           "ticker": "KXCPI-27AUG-T-0.5",
@@ -18962,7 +18938,7 @@
           "ticker": "KXCPI-27AUG-T0.8",
           "side": "yes",
           "title": "Will CPI rise more than 0.8% in August 2027?",
-          "ask": 0.08
+          "ask": 0.09
         }
       ]
     }
@@ -19516,8 +19492,8 @@
     ]
   },
   "backfill": {
-    "at": "2026-12-10T06:42:53.751192Z",
-    "interval_hours": 18.135626153416105,
+    "at": "2026-12-11T02:30:06.028396Z",
+    "interval_hours": 19.786654213733144,
     "attempted_trades": 0,
     "complete_trades": 0,
     "failed_trades": 0,
@@ -20418,6 +20394,16 @@
     {
       "at": "2026-12-10T06:42:53.751192Z",
       "interval_hours": 18.135626153416105,
+      "attempted_trades": 0,
+      "complete_trades": 0,
+      "failed_trades": 0,
+      "backfilled_fills": 0,
+      "late_exit_trades": [],
+      "max_exit_lag_hours": 0
+    },
+    {
+      "at": "2026-12-11T02:30:06.028396Z",
+      "interval_hours": 19.786654213733144,
       "attempted_trades": 0,
       "complete_trades": 0,
       "failed_trades": 0,
@@ -51744,7 +51730,7 @@
       }
     ],
     "health": {
-      "at": "2026-12-10T06:42:53.751192Z",
+      "at": "2026-12-11T02:30:06.028396Z",
       "failed_histories": [],
       "blocked_slices": 0
     },
