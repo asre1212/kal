@@ -2,7 +2,7 @@
   "schema": 1,
   "started_at": "2026-11-06T15:29:05.429626Z",
   "trial_end": "2026-12-06T15:29:05.429626Z",
-  "updated_at": "2026-12-13T01:03:29.966883Z",
+  "updated_at": "2026-12-13T14:20:43.575929Z",
   "buckets": {
     "day_maker": {
       "horizon": "day",
@@ -18042,9 +18042,25 @@
         "long_maker": 11249.6226,
         "long_taker": 11248.154
       }
+    },
+    {
+      "at": "2026-12-13T14:20:43.575929Z",
+      "equity": 99894.3866,
+      "cash": 99894.3866,
+      "fees": 139.6734,
+      "drawdown": 0.0012424492248244681,
+      "valuation_incomplete": false,
+      "buckets": {
+        "day_maker": 22520.6977,
+        "day_taker": 22577.8887,
+        "month_maker": 11193.0784,
+        "month_taker": 11104.9452,
+        "long_maker": 11249.6226,
+        "long_taker": 11248.154
+      }
     }
   ],
-  "runs": 83,
+  "runs": 84,
   "reviews": [
     {
       "at": "2026-11-06T16:00:48.499468Z",
@@ -18876,8 +18892,8 @@
   ],
   "health": {
     "backfill": {
-      "at": "2026-12-13T01:03:29.639287Z",
-      "interval_hours": 22.70206331875589,
+      "at": "2026-12-13T14:20:43.289171Z",
+      "interval_hours": 13.287033968965213,
       "attempted_trades": 0,
       "complete_trades": 0,
       "failed_trades": 0,
@@ -18887,7 +18903,7 @@
     },
     "errors": [],
     "data_gap": true,
-    "market_count": 1474,
+    "market_count": 1468,
     "book_count": 10,
     "requested_interval_minutes": 480,
     "status": "ok",
@@ -18897,20 +18913,20 @@
     {
       "horizon": "day",
       "strategy": "Threshold strangle",
-      "event": "KXBTCD-26DEC1221",
+      "event": "KXBTCD-26DEC1317",
       "cost_per_pair": 0.45,
       "legs": [
         {
-          "ticker": "KXBTCD-26DEC1221-T47599.99",
+          "ticker": "KXBTCD-26DEC1317-T47249.99",
           "side": "no",
-          "title": "Bitcoin price on Dec 12, 2026?",
-          "ask": 0.31
+          "title": "Bitcoin price on Dec 13, 2026?",
+          "ask": 0.18
         },
         {
-          "ticker": "KXBTCD-26DEC1221-T47899.99",
+          "ticker": "KXBTCD-26DEC1317-T48249.99",
           "side": "yes",
-          "title": "Bitcoin price on Dec 12, 2026?",
-          "ask": 0.14
+          "title": "Bitcoin price on Dec 13, 2026?",
+          "ask": 0.27
         }
       ]
     },
@@ -18938,13 +18954,13 @@
       "horizon": "month",
       "strategy": "Threshold strangle",
       "event": "KXU3-26DEC",
-      "cost_per_pair": 0.18,
+      "cost_per_pair": 0.42,
       "legs": [
         {
-          "ticker": "KXU3-26DEC-T3.8",
+          "ticker": "KXU3-26DEC-T3.9",
           "side": "no",
-          "title": "Will the unemployment rate (U-3) be above 3.8% in December?",
-          "ask": 0.08
+          "title": "Will the unemployment rate (U-3) be above 3.9% in December?",
+          "ask": 0.32
         },
         {
           "ticker": "KXU3-26DEC-T4.1",
@@ -19544,8 +19560,8 @@
     ]
   },
   "backfill": {
-    "at": "2026-12-13T01:03:29.639287Z",
-    "interval_hours": 22.70206331875589,
+    "at": "2026-12-13T14:20:43.289171Z",
+    "interval_hours": 13.287033968965213,
     "attempted_trades": 0,
     "complete_trades": 0,
     "failed_trades": 0,
@@ -20476,6 +20492,16 @@
     {
       "at": "2026-12-13T01:03:29.639287Z",
       "interval_hours": 22.70206331875589,
+      "attempted_trades": 0,
+      "complete_trades": 0,
+      "failed_trades": 0,
+      "backfilled_fills": 0,
+      "late_exit_trades": [],
+      "max_exit_lag_hours": 0
+    },
+    {
+      "at": "2026-12-13T14:20:43.289171Z",
+      "interval_hours": 13.287033968965213,
       "attempted_trades": 0,
       "complete_trades": 0,
       "failed_trades": 0,
@@ -51802,7 +51828,7 @@
       }
     ],
     "health": {
-      "at": "2026-12-13T01:03:29.639287Z",
+      "at": "2026-12-13T14:20:43.289171Z",
       "failed_histories": [],
       "blocked_slices": 0
     },
