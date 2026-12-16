@@ -2,7 +2,7 @@
   "schema": 1,
   "started_at": "2026-11-06T15:29:05.429626Z",
   "trial_end": "2026-12-06T15:29:05.429626Z",
-  "updated_at": "2026-12-16T04:15:08.530972Z",
+  "updated_at": "2026-12-16T19:24:18.708262Z",
   "buckets": {
     "day_maker": {
       "horizon": "day",
@@ -18106,9 +18106,25 @@
         "long_maker": 11249.6226,
         "long_taker": 11248.154
       }
+    },
+    {
+      "at": "2026-12-16T19:24:18.708262Z",
+      "equity": 99894.3866,
+      "cash": 99894.3866,
+      "fees": 139.6734,
+      "drawdown": 0.0012424492248244681,
+      "valuation_incomplete": false,
+      "buckets": {
+        "day_maker": 22520.6977,
+        "day_taker": 22577.8887,
+        "month_maker": 11193.0784,
+        "month_taker": 11104.9452,
+        "long_maker": 11249.6226,
+        "long_taker": 11248.154
+      }
     }
   ],
-  "runs": 87,
+  "runs": 88,
   "reviews": [
     {
       "at": "2026-11-06T16:00:48.499468Z",
@@ -18940,8 +18956,8 @@
   ],
   "health": {
     "backfill": {
-      "at": "2026-12-16T04:15:08.207152Z",
-      "interval_hours": 21.7776728243298,
+      "at": "2026-12-16T19:24:18.424256Z",
+      "interval_hours": 15.152748134533564,
       "attempted_trades": 0,
       "complete_trades": 0,
       "failed_trades": 0,
@@ -18951,13 +18967,53 @@
     },
     "errors": [],
     "data_gap": true,
-    "market_count": 1404,
-    "book_count": 8,
+    "market_count": 1484,
+    "book_count": 12,
     "requested_interval_minutes": 480,
     "status": "ok",
     "note": "8-hour snapshot collection with chronological resting-limit replay. Market stops/time exits require observed books; GitHub schedules may be delayed."
   },
   "candidates": [
+    {
+      "horizon": "day",
+      "strategy": "Threshold strangle",
+      "event": "KXBTCD-26DEC1617",
+      "cost_per_pair": 0.46,
+      "legs": [
+        {
+          "ticker": "KXBTCD-26DEC1617-T43249.99",
+          "side": "no",
+          "title": "Bitcoin price on Dec 16, 2026?",
+          "ask": 0.28
+        },
+        {
+          "ticker": "KXBTCD-26DEC1617-T43999.99",
+          "side": "yes",
+          "title": "Bitcoin price on Dec 16, 2026?",
+          "ask": 0.18
+        }
+      ]
+    },
+    {
+      "horizon": "day",
+      "strategy": "Threshold strangle",
+      "event": "KXNATGASD-26DEC1617",
+      "cost_per_pair": 0.45,
+      "legs": [
+        {
+          "ticker": "KXNATGASD-26DEC1617-T3.310",
+          "side": "no",
+          "title": "Will the natural gas close price be above 3.310 USD/MMBtu on December 16, 2026 at 5:00 PM EST?",
+          "ask": 0.34
+        },
+        {
+          "ticker": "KXNATGASD-26DEC1617-T3.365",
+          "side": "yes",
+          "title": "Will the natural gas close price be above 3.365 USD/MMBtu on December 16, 2026 at 5:00 PM EST?",
+          "ask": 0.11
+        }
+      ]
+    },
     {
       "horizon": "month",
       "strategy": "Threshold strangle",
@@ -19021,20 +19077,20 @@
     {
       "horizon": "long",
       "strategy": "Threshold strangle",
-      "event": "KXFED-27SEP",
-      "cost_per_pair": 0.4,
+      "event": "KXCPI-27AUG",
+      "cost_per_pair": 0.09,
       "legs": [
         {
-          "ticker": "KXFED-27SEP-T4.00",
+          "ticker": "KXCPI-27AUG-T-0.5",
           "side": "no",
-          "title": "Will the upper bound of the federal funds rate be above 4.00% following the Fed's Sep 15, 2027 meeting?",
-          "ask": 0.12
+          "title": "Will CPI rise more than -0.5% in August 2027?",
+          "ask": 0.03
         },
         {
-          "ticker": "KXFED-27SEP-T4.75",
+          "ticker": "KXCPI-27AUG-T0.8",
           "side": "yes",
-          "title": "Will the upper bound of the federal funds rate be above 4.75% following the Fed's Sep 15, 2027 meeting?",
-          "ask": 0.28
+          "title": "Will CPI rise more than 0.8% in August 2027?",
+          "ask": 0.06
         }
       ]
     }
@@ -19588,8 +19644,8 @@
     ]
   },
   "backfill": {
-    "at": "2026-12-16T04:15:08.207152Z",
-    "interval_hours": 21.7776728243298,
+    "at": "2026-12-16T19:24:18.424256Z",
+    "interval_hours": 15.152748134533564,
     "attempted_trades": 0,
     "complete_trades": 0,
     "failed_trades": 0,
@@ -20560,6 +20616,16 @@
     {
       "at": "2026-12-16T04:15:08.207152Z",
       "interval_hours": 21.7776728243298,
+      "attempted_trades": 0,
+      "complete_trades": 0,
+      "failed_trades": 0,
+      "backfilled_fills": 0,
+      "late_exit_trades": [],
+      "max_exit_lag_hours": 0
+    },
+    {
+      "at": "2026-12-16T19:24:18.424256Z",
+      "interval_hours": 15.152748134533564,
       "attempted_trades": 0,
       "complete_trades": 0,
       "failed_trades": 0,
@@ -51886,7 +51952,7 @@
       }
     ],
     "health": {
-      "at": "2026-12-16T04:15:08.207152Z",
+      "at": "2026-12-16T19:24:18.424256Z",
       "failed_histories": [],
       "blocked_slices": 0
     },
