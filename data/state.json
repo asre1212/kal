@@ -2,7 +2,7 @@
   "schema": 1,
   "started_at": "2026-11-06T15:29:05.429626Z",
   "trial_end": "2026-12-06T15:29:05.429626Z",
-  "updated_at": "2026-12-18T15:41:49.475242Z",
+  "updated_at": "2026-12-18T20:45:13.267669Z",
   "buckets": {
     "day_maker": {
       "horizon": "day",
@@ -18202,9 +18202,25 @@
         "long_maker": 11249.6226,
         "long_taker": 11248.154
       }
+    },
+    {
+      "at": "2026-12-18T20:45:13.267669Z",
+      "equity": 99894.3866,
+      "cash": 99894.3866,
+      "fees": 139.6734,
+      "drawdown": 0.0012424492248244681,
+      "valuation_incomplete": false,
+      "buckets": {
+        "day_maker": 22520.6977,
+        "day_taker": 22577.8887,
+        "month_maker": 11193.0784,
+        "month_taker": 11104.9452,
+        "long_maker": 11249.6226,
+        "long_taker": 11248.154
+      }
     }
   ],
-  "runs": 93,
+  "runs": 94,
   "reviews": [
     {
       "at": "2026-11-06T16:00:48.499468Z",
@@ -19009,6 +19025,58 @@
         "reversal_evidence": "A new phase requires reliable executable-book capture and exit timing over at least seven days, no unrecovered history gaps, cost/queue sensitivity and held-out validation across less-correlated events. Do not resume merely because P&L or a p-value improves.",
         "limitations": "Snapshot was 11.5h old at review; marks are estimates. Event IDs are not independent observations. Completed-only selection, partial-entry exclusions and repeated reviews remain confounded."
       }
+    },
+    {
+      "at": "2026-12-18T20:41:40Z",
+      "type": "FINAL TRIAL REVIEW",
+      "version": "limit-replay-v7-archived",
+      "title": "Trial complete: $105.61 loss; all exposure closed",
+      "summary": "Final equity $99,894.39, all cash. 95 funded trades closed across 31 event IDs; seven unfilled cancellations. All 40 matched entries completed under every target. No target demonstrated a reliable advantage. Last funded and counterfactual closures: December 6, 12:46 PM Eastern.",
+      "decisions": [
+        "KEEP all new entries paused. Initial 30-day trial ended December 6 without extension; all positions and profit-study variants are now closed. No new phase or capital reset.",
+        "KEEP all five profit-targets-v1 results and original entry versions unchanged. No target winner: all final returns negative, dependent event samples and wide uncertainty.",
+        "PAUSE scheduled data collection and recurring biweekly reviews because no orders, exposure or unresolved studies remain. Preserve push/manual publication and the public dashboard archive.",
+        "REVISE dashboard status to completed. Any restart requires a newly registered prospective phase, reliable executable-book and exit evidence, cost/queue stresses and out-of-sample validation."
+      ],
+      "report_path": "reviews/2026-12-18.html",
+      "evidence": {
+        "source_commit": "a2fba1b09a80a0950c74c3c71a6bd6a2264e50a2",
+        "snapshot": "2026-12-18T15:41:49.475242Z",
+        "full_evidence": "docs/reviews/2026-12-18.json",
+        "audit": {
+          "cash_differences": {
+            "day_maker": 0.0,
+            "day_taker": 0.0,
+            "month_maker": 0.0,
+            "month_taker": 0.0,
+            "long_maker": 0.0,
+            "long_taker": 0.0
+          },
+          "accounting_errors": [],
+          "fee_errors": [],
+          "sequence_errors": [],
+          "cap_errors": [],
+          "max_entry_outlay": 220.0231,
+          "archived_observations": 93,
+          "archived_unique_prints": 56584,
+          "backfilled_fills_checked": 590,
+          "missing_prints": [],
+          "split_errors": [],
+          "target_errors": []
+        },
+        "recent_cadence": {
+          "checks": 24,
+          "median_hours": 14.985315853456655,
+          "max_hours": 23.85433639480008,
+          "over9h": 20,
+          "failures": 0
+        },
+        "trial_end_unchanged": "2026-12-06T15:29:05.429626Z",
+        "all_exposure_closed": true,
+        "exact_change": "v6 to v7 archive metadata; remove scheduled cron; completed dashboard status. No economic model, capital, allocation, target, fee or historical ledger change.",
+        "next_period_hypothesis": "No next trading period registered. Archive contains final results; no ongoing exposure to monitor.",
+        "reversal_evidence": "A new phase must be explicitly registered after reliable book/exit timing validation and held-out economic evidence. Do not restart based on the best retrospective target or a p-value."
+      }
     }
   ],
   "changes": [
@@ -19036,8 +19104,8 @@
   ],
   "health": {
     "backfill": {
-      "at": "2026-12-18T15:41:49.267553Z",
-      "interval_hours": 9.267912208570374,
+      "at": "2026-12-18T20:45:12.935196Z",
+      "interval_hours": 5.056516654027833,
       "attempted_trades": 0,
       "complete_trades": 0,
       "failed_trades": 0,
@@ -19046,7 +19114,7 @@
       "max_exit_lag_hours": 0
     },
     "errors": [],
-    "data_gap": true,
+    "data_gap": false,
     "market_count": 1204,
     "book_count": 12,
     "requested_interval_minutes": 480,
@@ -19058,19 +19126,19 @@
       "horizon": "day",
       "strategy": "Threshold strangle",
       "event": "KXBTCD-26DEC1817",
-      "cost_per_pair": 0.53,
+      "cost_per_pair": 0.11,
       "legs": [
         {
-          "ticker": "KXBTCD-26DEC1817-T44499.99",
+          "ticker": "KXBTCD-26DEC1817-T44999.99",
           "side": "no",
           "title": "Bitcoin price on Dec 18, 2026?",
-          "ask": 0.33
+          "ask": 0.07
         },
         {
-          "ticker": "KXBTCD-26DEC1817-T45499.99",
+          "ticker": "KXBTCD-26DEC1817-T45999.99",
           "side": "yes",
           "title": "Bitcoin price on Dec 18, 2026?",
-          "ask": 0.2
+          "ask": 0.04
         }
       ]
     },
@@ -19078,19 +19146,19 @@
       "horizon": "day",
       "strategy": "Threshold strangle",
       "event": "KXNATGASW-26DEC1817",
-      "cost_per_pair": 0.39,
+      "cost_per_pair": 0.13,
       "legs": [
         {
           "ticker": "KXNATGASW-26DEC1817-T3.099",
           "side": "no",
           "title": "Will the natural gas close price be above 3.099 USD/MMBtu on December 18, 2026 at 5:00 PM EST?",
-          "ask": 0.28
+          "ask": 0.11
         },
         {
           "ticker": "KXNATGASW-26DEC1817-T3.199",
           "side": "yes",
           "title": "Will the natural gas close price be above 3.199 USD/MMBtu on December 18, 2026 at 5:00 PM EST?",
-          "ask": 0.11
+          "ask": 0.02
         }
       ]
     },
@@ -19098,19 +19166,19 @@
       "horizon": "month",
       "strategy": "Threshold strangle",
       "event": "KXCPIYOY-26DEC",
-      "cost_per_pair": 0.29,
+      "cost_per_pair": 0.32,
       "legs": [
         {
           "ticker": "KXCPIYOY-26DEC-T3.2",
           "side": "no",
           "title": "Will the rate of CPI inflation be above 3.2% for the year ending in December 2026?",
-          "ask": 0.2
+          "ask": 0.19
         },
         {
           "ticker": "KXCPIYOY-26DEC-T3.4",
           "side": "yes",
           "title": "Will the rate of CPI inflation be above 3.4% for the year ending in December 2026?",
-          "ask": 0.09
+          "ask": 0.13
         }
       ]
     },
@@ -19144,13 +19212,13 @@
           "ticker": "KXIMPEACH-27-JUL01",
           "side": "yes",
           "title": "Will the President be impeached before Jul 1, 2027?",
-          "ask": 0.34
+          "ask": 0.35
         },
         {
           "ticker": "KXIMPEACH-27-OCT01",
           "side": "no",
           "title": "Will the President be impeached before Oct 1, 2027?",
-          "ask": 0.53
+          "ask": 0.52
         }
       ]
     },
@@ -19340,7 +19408,7 @@
     "paused_for_risk": false
   },
   "config": {
-    "version": "limit-replay-v6-exit-only",
+    "version": "limit-replay-v7-archived",
     "initial_capital": 100000,
     "reserve": 10000,
     "bucket_capital": 15000,
@@ -19395,7 +19463,7 @@
       "long_maker",
       "long_taker"
     ],
-    "notes": "Initial 30-day forward test; $100,000 TOTAL including $10,000 reserve. Owner allocation: day $45k, month $22.5k, long $22.5k, equally split by entry mode. Same-day new entries paused November 20 for exit-timing failures; earmarked cash stays idle. Combined trade outlay including modeled fees remains capped at $2,000. December 4: pause creation of all new trade baskets because polling reliability deteriorated. Existing orders/positions continue original exit management. No extension of the December 6 trial boundary.",
+    "notes": "Initial 30-day forward test; $100,000 TOTAL including $10,000 reserve. Owner allocation: day $45k, month $22.5k, long $22.5k, equally split by entry mode. Same-day new entries paused November 20 for exit-timing failures; earmarked cash stays idle. Combined trade outlay including modeled fees remains capped at $2,000. December 4: pause creation of all new trade baskets because polling reliability deteriorated. Existing orders/positions continue original exit management. No extension of the December 6 trial boundary. December 18 final audit: all funded and counterfactual positions closed December 6. Archive the trial; no new phase; scheduled collection stopped.",
     "execution_model": "touch-volume-v2",
     "cadence_started_at": "2026-11-06T16:00:48.499468Z",
     "cadence_review_due_at": "2026-11-08T16:00:48.499468Z",
@@ -19463,7 +19531,11 @@
       "decision": "NO EXTENSION; monitor existing orders and exits",
       "original_trial_end": "2026-12-06T15:29:05.429626Z",
       "new_phase": false
-    }
+    },
+    "study_status": "completed",
+    "completed_at": "2026-12-06T17:46:15.846548Z",
+    "archived_at": "2026-12-18T20:41:40Z",
+    "scheduled_collection_enabled": false
   },
   "diagnostics": {
     "method": "2,000 event-cluster bootstrap resamples; 95% percentile interval; minimum 20 event blocks. Not adjusted for cross-event correlation or multiple comparisons. Worst-tail mean uses lowest 5% of trade returns and is descriptive, not a forecast. No annualized Sharpe for this short trial.",
@@ -19724,8 +19796,8 @@
     ]
   },
   "backfill": {
-    "at": "2026-12-18T15:41:49.267553Z",
-    "interval_hours": 9.267912208570374,
+    "at": "2026-12-18T20:45:12.935196Z",
+    "interval_hours": 5.056516654027833,
     "attempted_trades": 0,
     "complete_trades": 0,
     "failed_trades": 0,
@@ -20756,6 +20828,16 @@
     {
       "at": "2026-12-18T15:41:49.267553Z",
       "interval_hours": 9.267912208570374,
+      "attempted_trades": 0,
+      "complete_trades": 0,
+      "failed_trades": 0,
+      "backfilled_fills": 0,
+      "late_exit_trades": [],
+      "max_exit_lag_hours": 0
+    },
+    {
+      "at": "2026-12-18T20:45:12.935196Z",
+      "interval_hours": 5.056516654027833,
       "attempted_trades": 0,
       "complete_trades": 0,
       "failed_trades": 0,
@@ -52082,7 +52164,7 @@
       }
     ],
     "health": {
-      "at": "2026-12-18T15:41:49.267553Z",
+      "at": "2026-12-18T20:45:12.935196Z",
       "failed_histories": [],
       "blocked_slices": 0
     },
