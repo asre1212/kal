@@ -802,5 +802,57 @@
       "reversal_evidence": "A new phase requires reliable executable-book capture and exit timing over at least seven days, no unrecovered history gaps, cost/queue sensitivity and held-out validation across less-correlated events. Do not resume merely because P&L or a p-value improves.",
       "limitations": "Snapshot was 11.5h old at review; marks are estimates. Event IDs are not independent observations. Completed-only selection, partial-entry exclusions and repeated reviews remain confounded."
     }
+  },
+  {
+    "at": "2026-12-18T20:41:40Z",
+    "type": "FINAL TRIAL REVIEW",
+    "version": "limit-replay-v7-archived",
+    "title": "Trial complete: $105.61 loss; all exposure closed",
+    "summary": "Final equity $99,894.39, all cash. 95 funded trades closed across 31 event IDs; seven unfilled cancellations. All 40 matched entries completed under every target. No target demonstrated a reliable advantage. Last funded and counterfactual closures: December 6, 12:46 PM Eastern.",
+    "decisions": [
+      "KEEP all new entries paused. Initial 30-day trial ended December 6 without extension; all positions and profit-study variants are now closed. No new phase or capital reset.",
+      "KEEP all five profit-targets-v1 results and original entry versions unchanged. No target winner: all final returns negative, dependent event samples and wide uncertainty.",
+      "PAUSE scheduled data collection and recurring biweekly reviews because no orders, exposure or unresolved studies remain. Preserve push/manual publication and the public dashboard archive.",
+      "REVISE dashboard status to completed. Any restart requires a newly registered prospective phase, reliable executable-book and exit evidence, cost/queue stresses and out-of-sample validation."
+    ],
+    "report_path": "reviews/2026-12-18.html",
+    "evidence": {
+      "source_commit": "a2fba1b09a80a0950c74c3c71a6bd6a2264e50a2",
+      "snapshot": "2026-12-18T15:41:49.475242Z",
+      "full_evidence": "docs/reviews/2026-12-18.json",
+      "audit": {
+        "cash_differences": {
+          "day_maker": 0.0,
+          "day_taker": 0.0,
+          "month_maker": 0.0,
+          "month_taker": 0.0,
+          "long_maker": 0.0,
+          "long_taker": 0.0
+        },
+        "accounting_errors": [],
+        "fee_errors": [],
+        "sequence_errors": [],
+        "cap_errors": [],
+        "max_entry_outlay": 220.0231,
+        "archived_observations": 93,
+        "archived_unique_prints": 56584,
+        "backfilled_fills_checked": 590,
+        "missing_prints": [],
+        "split_errors": [],
+        "target_errors": []
+      },
+      "recent_cadence": {
+        "checks": 24,
+        "median_hours": 14.985315853456655,
+        "max_hours": 23.85433639480008,
+        "over9h": 20,
+        "failures": 0
+      },
+      "trial_end_unchanged": "2026-12-06T15:29:05.429626Z",
+      "all_exposure_closed": true,
+      "exact_change": "v6 to v7 archive metadata; remove scheduled cron; completed dashboard status. No economic model, capital, allocation, target, fee or historical ledger change.",
+      "next_period_hypothesis": "No next trading period registered. Archive contains final results; no ongoing exposure to monitor.",
+      "reversal_evidence": "A new phase must be explicitly registered after reliable book/exit timing validation and held-out economic evidence. Do not restart based on the best retrospective target or a p-value."
+    }
   }
 ]

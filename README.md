@@ -110,3 +110,7 @@ The original entry trial ends **December 6, 2026 at 10:29 AM Eastern**. Entries 
 ## December 4 review and trial decision
 
 [Full review](https://asre1212.github.io/kal/reviews/2026-12-04.html). Version `limit-replay-v6-exit-only` pauses creation of all new baskets. Existing orders and positions continue their original management. The December 6, 10:29 AM Eastern boundary is unchanged; **no extension or new phase** is registered. Eight-hour collection and biweekly reviews continue for residual exits. Capital, owner allocation, fees, all historical fills and `profit-targets-v1` remain unchanged. Resumption requires a new prospective validation phase with reliable execution evidence.
+
+## December 18 final trial review
+
+[Final review](https://asre1212.github.io/kal/reviews/2026-12-18.html). All funded and counterfactual positions closed December 6 at 12:46 PM Eastern. Final equity: **$99,894.3866**, all cash; net **−$105.6134**. Version `limit-replay-v7-archived` records completion. All entry pauses remain; no new phase is registered. Scheduled collection and biweekly reviews stop because no exposure remains. Push/manual publishing and all ledger/history files remain available. Earlier cadence and monitoring sections describe the historical trial, not an active schedule.
