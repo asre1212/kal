@@ -2,7 +2,7 @@
   "schema": 1,
   "started_at": "2026-11-06T15:29:05.429626Z",
   "trial_end": "2026-12-06T15:29:05.429626Z",
-  "updated_at": "2026-12-18T06:25:44.783602Z",
+  "updated_at": "2026-12-18T15:41:49.475242Z",
   "buckets": {
     "day_maker": {
       "horizon": "day",
@@ -18186,9 +18186,25 @@
         "long_maker": 11249.6226,
         "long_taker": 11248.154
       }
+    },
+    {
+      "at": "2026-12-18T15:41:49.475242Z",
+      "equity": 99894.3866,
+      "cash": 99894.3866,
+      "fees": 139.6734,
+      "drawdown": 0.0012424492248244681,
+      "valuation_incomplete": false,
+      "buckets": {
+        "day_maker": 22520.6977,
+        "day_taker": 22577.8887,
+        "month_maker": 11193.0784,
+        "month_taker": 11104.9452,
+        "long_maker": 11249.6226,
+        "long_taker": 11248.154
+      }
     }
   ],
-  "runs": 92,
+  "runs": 93,
   "reviews": [
     {
       "at": "2026-11-06T16:00:48.499468Z",
@@ -19020,8 +19036,8 @@
   ],
   "health": {
     "backfill": {
-      "at": "2026-12-18T06:25:44.479862Z",
-      "interval_hours": 9.34586953924762,
+      "at": "2026-12-18T15:41:49.267553Z",
+      "interval_hours": 9.267912208570374,
       "attempted_trades": 0,
       "complete_trades": 0,
       "failed_trades": 0,
@@ -19031,7 +19047,7 @@
     },
     "errors": [],
     "data_gap": true,
-    "market_count": 1138,
+    "market_count": 1204,
     "book_count": 12,
     "requested_interval_minutes": 480,
     "status": "ok",
@@ -19042,19 +19058,19 @@
       "horizon": "day",
       "strategy": "Threshold strangle",
       "event": "KXBTCD-26DEC1817",
-      "cost_per_pair": 0.44,
+      "cost_per_pair": 0.53,
       "legs": [
         {
-          "ticker": "KXBTCD-26DEC1817-T41999.99",
+          "ticker": "KXBTCD-26DEC1817-T44499.99",
           "side": "no",
           "title": "Bitcoin price on Dec 18, 2026?",
-          "ask": 0.05
+          "ask": 0.33
         },
         {
           "ticker": "KXBTCD-26DEC1817-T45499.99",
           "side": "yes",
           "title": "Bitcoin price on Dec 18, 2026?",
-          "ask": 0.39
+          "ask": 0.2
         }
       ]
     },
@@ -19062,19 +19078,19 @@
       "horizon": "day",
       "strategy": "Threshold strangle",
       "event": "KXNATGASW-26DEC1817",
-      "cost_per_pair": 0.34,
+      "cost_per_pair": 0.39,
       "legs": [
         {
-          "ticker": "KXNATGASW-26DEC1817-T2.999",
+          "ticker": "KXNATGASW-26DEC1817-T3.099",
           "side": "no",
-          "title": "Will the natural gas close price be above 2.999 USD/MMBtu on December 18, 2026 at 5:00 PM EST?",
-          "ask": 0.12
+          "title": "Will the natural gas close price be above 3.099 USD/MMBtu on December 18, 2026 at 5:00 PM EST?",
+          "ask": 0.28
         },
         {
           "ticker": "KXNATGASW-26DEC1817-T3.199",
           "side": "yes",
           "title": "Will the natural gas close price be above 3.199 USD/MMBtu on December 18, 2026 at 5:00 PM EST?",
-          "ask": 0.22
+          "ask": 0.11
         }
       ]
     },
@@ -19082,13 +19098,13 @@
       "horizon": "month",
       "strategy": "Threshold strangle",
       "event": "KXCPIYOY-26DEC",
-      "cost_per_pair": 0.28,
+      "cost_per_pair": 0.29,
       "legs": [
         {
           "ticker": "KXCPIYOY-26DEC-T3.2",
           "side": "no",
           "title": "Will the rate of CPI inflation be above 3.2% for the year ending in December 2026?",
-          "ask": 0.19
+          "ask": 0.2
         },
         {
           "ticker": "KXCPIYOY-26DEC-T3.4",
@@ -19102,13 +19118,13 @@
       "horizon": "month",
       "strategy": "Threshold strangle",
       "event": "KXFED-27JAN",
-      "cost_per_pair": 0.19,
+      "cost_per_pair": 0.2,
       "legs": [
         {
           "ticker": "KXFED-27JAN-T4.25",
           "side": "no",
           "title": "Will the upper bound of the federal funds rate be above 4.25% following the Fed's Jan 27, 2027 meeting?",
-          "ask": 0.16
+          "ask": 0.17
         },
         {
           "ticker": "KXFED-27JAN-T4.50",
@@ -19122,19 +19138,19 @@
       "horizon": "long",
       "strategy": "Outside timing window",
       "event": "KXIMPEACH",
-      "cost_per_pair": 0.83,
+      "cost_per_pair": 0.87,
       "legs": [
         {
           "ticker": "KXIMPEACH-27-JUL01",
           "side": "yes",
           "title": "Will the President be impeached before Jul 1, 2027?",
-          "ask": 0.32
+          "ask": 0.34
         },
         {
           "ticker": "KXIMPEACH-27-OCT01",
           "side": "no",
           "title": "Will the President be impeached before Oct 1, 2027?",
-          "ask": 0.51
+          "ask": 0.53
         }
       ]
     },
@@ -19708,8 +19724,8 @@
     ]
   },
   "backfill": {
-    "at": "2026-12-18T06:25:44.479862Z",
-    "interval_hours": 9.34586953924762,
+    "at": "2026-12-18T15:41:49.267553Z",
+    "interval_hours": 9.267912208570374,
     "attempted_trades": 0,
     "complete_trades": 0,
     "failed_trades": 0,
@@ -20730,6 +20746,16 @@
     {
       "at": "2026-12-18T06:25:44.479862Z",
       "interval_hours": 9.34586953924762,
+      "attempted_trades": 0,
+      "complete_trades": 0,
+      "failed_trades": 0,
+      "backfilled_fills": 0,
+      "late_exit_trades": [],
+      "max_exit_lag_hours": 0
+    },
+    {
+      "at": "2026-12-18T15:41:49.267553Z",
+      "interval_hours": 9.267912208570374,
       "attempted_trades": 0,
       "complete_trades": 0,
       "failed_trades": 0,
@@ -52056,7 +52082,7 @@
       }
     ],
     "health": {
-      "at": "2026-12-18T06:25:44.479862Z",
+      "at": "2026-12-18T15:41:49.267553Z",
       "failed_histories": [],
       "blocked_slices": 0
     },
